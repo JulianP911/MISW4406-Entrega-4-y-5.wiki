@@ -8,4 +8,4 @@
 * [Descripción de actividades por los miembros](https://github.com/JulianP911/MISW4406-Entrega-4/wiki/Descripci%C3%B3n-de-actividades-por-los-miembros)
 
 > Video
-  - [Video - Entrega]()
+  - [Video - Entrega](https://uniandes-my.sharepoint.com/:v:/g/personal/j_padilla_uniandes_edu_co/EdqHcTS0HLNCtHF5RB4vS3EBjKi7k2l5erDQD36b-UxX_A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=cGenz8)
