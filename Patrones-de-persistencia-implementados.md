@@ -1,0 +1,8 @@
+En los microservicios, el objetivo fue analizar cuál era el patrón más adecuado para cada caso, ya sea **CRUD** o **Event Storming**, según las necesidades específicas de cada uno. En la siguiente tabla se detalla el patrón utilizado en cada microservicio y la razón de su elección.
+
+|Microservicio|Patrón de persistencia|Justificación|
+|-------------|--------------------------|-------------|
+|Gestor de archivos|CRUD|En este microservicio se optó por el patrón **CRUD** para garantizar la persistencia del estado original de una imagen, permitiendo su recuperación en caso de que se requiera acceder a la versión inicial cargada|
+|Anonimizador|Event storming|En este microservicio se optó por Event Storming debido a que la base de datos no está diseñada para consultas directas, sino para registrar una traza de los comandos recibidos y las acciones ejecutadas en respuesta a cada uno|
+|Validador de anonimizado|CRUD|En este microservicio se optó por el patrón **CRUD** para llevar un control de las imágenes médicas, diferenciando entre las validadas y las no validadas. Esto permite conocer el estado de una imagen médica cuando sea necesario|
+|Modelos IA|CRUD|En este microservicio se optó por el patrón **CRUD** para disponibilizar los data frames de cada imagen médica, permitiendo que los modelos de IA iteren sobre las imágenes y, al finalizar el proceso, almacenen el data frame correspondiente de cada una|
