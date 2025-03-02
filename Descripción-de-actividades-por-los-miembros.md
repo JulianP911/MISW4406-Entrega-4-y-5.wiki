@@ -8,13 +8,13 @@
 
 * Definición e implementación del microservicio correspondiente a **validador_anonimizador** bajo las especificaciones y lineamientos definidos para la arquitectura establecida.
 * Creación de la base de datos para el microservicio con su respectiva validación de almacenamiento de la información a persistir.
-* **Documentación de la wiki:** Justificación de los tipos de eventos empleados / CRUD en la capa de datos
+* **Documentación de la wiki:** Justificación de los tipos de eventos empleados.
 
 ### Daniel Felipe Parra Hernandez
 
 * Definición e implementación del microservicio correspondiente a **anonimizador** bajo las especificaciones y lineamientos definidos para la arquitectura establecida.
 * Creación de la base de datos para el microservicio con su respectiva validación de almacenamiento de la información a persistir.
-* **Documentación de la wiki:** Escenarios de calidad a satisfacer / Comunicación comandos y eventos.
+* **Documentación de la wiki:** Escenarios de calidad a satisfacer / CRUD en la capa de datos.
 
 ### Santiago Fajardo Téllez
 
