@@ -1,6 +1,6 @@
 > Entregables
 
-* [Escenarios de calidad a satisfacer]()
+* [Escenarios de calidad a satisfacer](https://github.com/JulianP911/MISW4406-Entrega-4/wiki/Escenarios-de-calidad-a-satisfacer)
 * [Comunicación comandos y eventos]()
 * [Apache Pulser]()
 * [Justificación de los tipos de eventos empleados]()
