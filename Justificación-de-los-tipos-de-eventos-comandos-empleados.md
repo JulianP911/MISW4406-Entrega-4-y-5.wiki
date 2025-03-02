@@ -1,3 +1,5 @@
+ A continuación, se presenta un tabla con la información de los tipos de eventos/comandos empleados con su uso/justificación para la comunicación entre los microservicios desarrollados:
+
 |Microservicio|Comando de dominio|Comando de Integración|Uso|
 |-------------|------------------|----------------------|--|
 |Gestor de archivos|ArchivoPublicadoDominio|ArchivoPublicadoIntegracion|Comandos para la persistencia de la imagen médica y enviar comando al anonimizador.|
