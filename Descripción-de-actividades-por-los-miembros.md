@@ -12,4 +12,4 @@
 
 ### Santiago Fajardo Téllez
 
-* Revisión y acoplamiento del manejo transversal de la comunicación entre microservicios (modelosIA, validador_anonimizador, anonimizador y gestor_archivos) mediante el uso de comandos y eventos dentro del sistema. Asimismo, la revisión de implementación y ejecución del broker Apache Pulsar.
+* Revisión y acoplamiento del manejo transversal de la comunicación entre microservicios **(**modelosIA, validador_anonimizador, anonimizador y gestor_archivos**)** mediante el uso de comandos y eventos dentro del sistema. Asimismo, la revisión de implementación y ejecución del broker Apache Pulsar.
