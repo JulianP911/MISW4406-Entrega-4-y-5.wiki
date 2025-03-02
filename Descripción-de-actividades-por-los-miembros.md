@@ -27,3 +27,4 @@
 * Peer programing entre los integrantes del equipo para la solución de problemas de desarrollo.
 * Reunión con el tutor asignado para el despeje de dudas y solución a problemas técnicos.
 * Reuniones de trabajo constante en equipo para el desarrollo del proyecto.
+* Prueba de despliegue de la arquitectura en el nube.
