@@ -10,7 +10,7 @@ A partir de los resultados y conclusiones del experimento, los puntos de vista d
 
 A continuación, se presenta el punto de vista C&C:
 
-
+![Punto de vista - C C](https://github.com/user-attachments/assets/41916314-d5b5-4529-9667-b24bc5a1ceb3)
 
 A continuación, se presenta el punto de vista Módulos:
 
