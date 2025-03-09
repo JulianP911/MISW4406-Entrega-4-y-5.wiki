@@ -1,4 +1,4 @@
-# Entrega 4 - Prueba de concepto (experimentación)
+# Entrega 5 - Prueba de concepto final
 
 ## Integrantes
 
