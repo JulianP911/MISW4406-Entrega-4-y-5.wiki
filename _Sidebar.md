@@ -1,4 +1,4 @@
-> Entregables
+> Entregables - Entrega 4
 
 * [Escenarios de calidad a satisfacer](https://github.com/JulianP911/MISW4406-Entrega-4/wiki/Escenarios-de-calidad-a-satisfacer)
 * [Apache Pulsar](https://github.com/JulianP911/MISW4406-Entrega-4/wiki/Apache-Pulsar)
@@ -7,5 +7,13 @@
 * [Patrones de persistencia implementados](https://github.com/JulianP911/MISW4406-Entrega-4/wiki/Patrones-de-persistencia-implementados)
 * [Descripción de actividades por los miembros](https://github.com/JulianP911/MISW4406-Entrega-4/wiki/Descripci%C3%B3n-de-actividades-por-los-miembros)
 
-> Video
-  - [Video - Entrega](https://uniandes-my.sharepoint.com/:v:/g/personal/j_padilla_uniandes_edu_co/EdqHcTS0HLNCtHF5RB4vS3EBjKi7k2l5erDQD36b-UxX_A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=cGenz8)
+> Entregables - Entrega 5
+* [Justificación del patrón de sagas implementado]()
+* [Demostración del coordinador de sagas (Saga Log)]()
+* [Resultados cualitativos y cuantitativos sobre la experimentación]()
+* [Conclusiones de la hipótesis del experimento]()
+* [Refinamiento de diagramas TO-BE y puntos de vista]()
+
+> Videos
+  - [Video - Entrega 4](https://uniandes-my.sharepoint.com/:v:/g/personal/j_padilla_uniandes_edu_co/EdqHcTS0HLNCtHF5RB4vS3EBjKi7k2l5erDQD36b-UxX_A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=cGenz8)
+  - [Video - Entrega 5]()
