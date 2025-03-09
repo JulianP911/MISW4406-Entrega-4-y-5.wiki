@@ -11,3 +11,28 @@ El patrón de orquestación es adecuado para este caso porque proporciona un alt
 
 En caso de que un comando falle en algún punto del flujo, la saga dispara automáticamente la compensación correspondiente para revertir los efectos de los pasos previos. Esto significa que cada acción tiene una operación de deshacer asociada, lo que permite que el sistema vuelva a un estado consistente sin dejar procesos incompletos ni datos en un estado incorrecto. Este enfoque reduce la posibilidad de inconsistencias y mejora la resiliencia del sistema ante errores en el procesamiento de imágenes.
 
+
+Las transacciones utilizadas, conformadas por comando, evento, error y compensación, fueron las siguientes:  
+
+```python
+Transaccion(
+    index=1,
+    comando=CargarImagenMedica,
+    evento=ArchivoPublicado,
+    error=ArchivoPublicacionFallidaGestorArchivos,
+    compensacion=EliminarImagenMedica,
+),
+Transaccion(
+    index=2,
+    comando=ComandoAnonimizarImagen,
+    evento=ImagenAnonimizada,
+    error=ImagenAnonimizacionFallida,
+    compensacion=DeshacerAnonimizacionImagenMedica,
+),
+Transaccion(
+    index=3,
+    comando=ValidarAnonimizacionImagenMedica,
+    evento=ImagenAnonimizadaValidada,
+    error=ImagenAnonimizadaValidacionFallida,
+    compensacion=DeshacerValidacionAnonimizacionImagenMedica,
+)
