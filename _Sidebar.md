@@ -8,7 +8,7 @@
 * [Descripción de actividades por los miembros](https://github.com/JulianP911/MISW4406-Entrega-4/wiki/Descripci%C3%B3n-de-actividades-por-los-miembros)
 
 > Entregables - Entrega 5
-* [Justificación del patrón de sagas implementado]()
+* [Justificación del patrón de sagas implementado](https://github.com/JulianP911/MISW4406-Entrega-4-y-5/wiki/Justificaci%C3%B3n-del-patr%C3%B3n-de-sagas-implementado)
 * [Demostración del coordinador de sagas (Saga Log)]()
 * [Resultados cualitativos y cuantitativos sobre la experimentación]()
 * [Conclusiones de la hipótesis del experimento]()
