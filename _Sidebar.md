@@ -11,7 +11,7 @@
 * [Justificación del patrón de sagas implementado](https://github.com/JulianP911/MISW4406-Entrega-4-y-5/wiki/Justificaci%C3%B3n-del-patr%C3%B3n-de-sagas-implementado)
 * [Demostración del coordinador de sagas (Saga Log)](https://github.com/JulianP911/MISW4406-Entrega-4-y-5/wiki/Empleo-del-coordinador-de-sagas-(Saga-Log))
 * [Resultados cualitativos y cuantitativos sobre la experimentación](https://github.com/JulianP911/MISW4406-Entrega-4-y-5/wiki/Resultados-cualitativos-y-cuantitativos)
-* [Conclusiones de la hipótesis del experimento]()
+* [Conclusiones de la hipótesis del experimento](https://github.com/JulianP911/MISW4406-Entrega-4-y-5/wiki/Conclusiones-del-experimento)
 * [Refinamiento de diagramas TO-BE y puntos de vista](https://github.com/JulianP911/MISW4406-Entrega-4-y-5/wiki/Refinamiento-de-diagrama-TO%E2%80%90BE-y-puntos-de-vista)
 
 > Videos
