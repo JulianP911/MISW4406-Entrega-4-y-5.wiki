@@ -12,7 +12,7 @@
 * [Demostración del coordinador de sagas (Saga Log)](https://github.com/JulianP911/MISW4406-Entrega-4-y-5/wiki/Empleo-del-coordinador-de-sagas-(Saga-Log))
 * [Resultados cualitativos y cuantitativos sobre la experimentación](https://github.com/JulianP911/MISW4406-Entrega-4-y-5/wiki/Resultados-cualitativos-y-cuantitativos)
 * [Conclusiones de la hipótesis del experimento]()
-* [Refinamiento de diagramas TO-BE y puntos de vista]()
+* [Refinamiento de diagramas TO-BE y puntos de vista](https://github.com/JulianP911/MISW4406-Entrega-4-y-5/wiki/Refinamiento-de-diagrama-TO%E2%80%90BE-y-puntos-de-vista)
 
 > Videos
   - [Video - Entrega 4](https://uniandes-my.sharepoint.com/:v:/g/personal/j_padilla_uniandes_edu_co/EdqHcTS0HLNCtHF5RB4vS3EBjKi7k2l5erDQD36b-UxX_A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=cGenz8)
