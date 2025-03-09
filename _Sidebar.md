@@ -9,7 +9,7 @@
 
 > Entregables - Entrega 5
 * [Justificación del patrón de sagas implementado](https://github.com/JulianP911/MISW4406-Entrega-4-y-5/wiki/Justificaci%C3%B3n-del-patr%C3%B3n-de-sagas-implementado)
-* [Demostración del coordinador de sagas (Saga Log)]()
+* [Demostración del coordinador de sagas (Saga Log)](https://github.com/JulianP911/MISW4406-Entrega-4-y-5/wiki/Empleo-del-coordinador-de-sagas-(Saga-Log))
 * [Resultados cualitativos y cuantitativos sobre la experimentación](https://github.com/JulianP911/MISW4406-Entrega-4-y-5/wiki/Resultados-cualitativos-y-cuantitativos)
 * [Conclusiones de la hipótesis del experimento]()
 * [Refinamiento de diagramas TO-BE y puntos de vista]()
